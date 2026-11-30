@@ -8,7 +8,7 @@ require (
 	github.com/go-resty/resty/v2 v2.17.2
 	github.com/jarcoal/httpmock v1.4.2
 	github.com/julienschmidt/httprouter v1.3.0
-	github.com/mrz1836/go-api-router v1.1.3
+	github.com/mrz1836/go-api-router v1.1.4
 	github.com/stretchr/testify v1.12.1
 )
 
@@ -20,11 +20,11 @@ require (
 	github.com/gorilla/mux v1.8.1 // indirect
 	github.com/matryer/respond v1.0.1 // indirect
 	github.com/mrz1836/go-logger v1.0.7 // indirect
-	github.com/mrz1836/go-parameters v1.0.9 // indirect
+	github.com/mrz1836/go-parameters v1.0.10 // indirect
 	github.com/newrelic/go-agent/v3 v3.45.0 // indirect
 	github.com/newrelic/go-agent/v3/integrations/nrhttprouter v1.1.5 // indirect
 	github.com/ugorji/go/codec v1.3.2 // indirect
-	go.yaml.in/yaml/v3 v3.0.5 // indirect
+	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/crypto v0.58.0 // indirect
 	golang.org/x/net v0.62.0 // indirect
 	golang.org/x/sys v0.49.0 // indirect
